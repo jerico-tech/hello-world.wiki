@@ -92,7 +92,7 @@ origin https://github.com/someaccount/someproject.git (fetch)origin https://gith
 
 复制此ssh链接，然后使用命令 git remote set-url 来调整你的url。
 
-git remoteset-url origin git@github.com:someaccount/someproject.git
+git remote set-url origin git@github.com:someaccount/someproject.git
 
 然后你可以再用命令 git remote -v 查看一下，url是否已经变成了ssh地址。
 
