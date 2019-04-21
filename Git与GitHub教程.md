@@ -117,7 +117,7 @@ git remoteset-url origin git@github.com:someaccount/someproject.git
 
 ##### 不选择（不初始化仓库）
 
-`这种方式，是先初始化本地git，再把git提交成远程分支的`
+**`这种方式，是先初始化本地git，再把git提交成远程分支的`**
 
 ![](https://github.com/hairui1986sd/hello-world/blob/master/images/1555771552525.png)
 
