@@ -28,13 +28,13 @@ git clone https://github.com/hairui1986sd/vue-land.git
 
 2. 通过命令git init把这个文件夹变成Git可管理的仓库，这时你会发现hello-vue里面多了个.git文件夹，它是Git用来跟踪和管理版本库的。如果你看不到，是因为它默认是隐藏文件，那你就需要设置一下让隐藏文件可见；
 
-3. 把你的本地项目粘贴到这个本地Git仓库里面（粘贴后你可以通过git status来查看你当前的状态），然后通过git add把项目添加到仓库（或git add .把该目录下的所有文件添加到仓库，注意点是用空格隔开的）。在这个过程中你其实可以一直使用git status来查看你当前的状态。
+3. 把你的本地项目粘贴到这个本地Git仓库里面（粘贴后你可以通过git status来查看你当前的状态），由于本地项目就是该目录（hello-vue），因此不用粘贴，然后通过git add把项目添加到仓库（或git add .把该目录下的所有文件添加到仓库，注意点是用空格隔开的）。在这个过程中你其实可以一直使用git status来查看你当前的状态。
 
 4. 用git commit把项目提交到仓库。-m后面引号里面是本次提交的注释内容，这个可以不写，但最好写上，不然会报错，详情自行Google。 好了，我们本地Git仓库这边的工作做完了，下面就到了连接远程仓库（也就是连接Github）；
 
 5. 在Github上创建一个Git仓库。你可以直接点New repository来创建，比如我创建了一个hello-vue的仓库；
 
-6. 在Github上创建好Git仓库之后我们就可以和本地仓库进行关联了，根据创建好的Git仓库页面的提示，可以在本地hello-vue仓库的命令行输入：$ git remote add origin https://github.com/hairui1986sd/hello-vue.git，注意origin后面加的是你Github上创建好的仓库的地址。
+6. 在Github上创建好Git仓库之后，就可以和本地仓库进行关联了，根据创建好的Git仓库页面的提示，可以在本地hello-vue仓库的命令行输入：$ git remote add origin https://github.com/hairui1986sd/hello-vue.git，注意origin后面加的是你Github上创建好的仓库的地址。
 关联好之后我们就可以把本地库的所有内容推送到远程仓库（也就是Github）上了，通过：
 $ git push -u origin master
 由于新建的远程仓库是空的，所以要加上-u这个参数，等远程仓库里面有了内容之后，下次再从本地库上传内容的时候只需下面这样就可以了：
