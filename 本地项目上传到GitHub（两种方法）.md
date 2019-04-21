@@ -34,14 +34,14 @@ git clone https://github.com/hairui1986sd/vue-land.git
 
 5. 在Github上创建一个Git仓库。你可以直接点New repository来创建，比如我创建了一个hello-vue的仓库；
 
-6. 在Github上创建好Git仓库之后我们就可以和本地仓库进行关联了，根据创建好的Git仓库页面的提示，可以在本地hello-vue仓库的命令行输入：$ git remote add origin https://github.com/guyibang/TEST2.git，注意origin后面加的是你Github上创建好的仓库的地址。
+6. 在Github上创建好Git仓库之后我们就可以和本地仓库进行关联了，根据创建好的Git仓库页面的提示，可以在本地hello-vue仓库的命令行输入：$ git remote add origin https://github.com/hairui1986sd/hello-vue.git，注意origin后面加的是你Github上创建好的仓库的地址。
 关联好之后我们就可以把本地库的所有内容推送到远程仓库（也就是Github）上了，通过：
 $ git push -u origin master
 由于新建的远程仓库是空的，所以要加上-u这个参数，等远程仓库里面有了内容之后，下次再从本地库上传内容的时候只需下面这样就可以了：
 $ git push origin master 上传项目的过程可能需要等一段时间，过会再重新刷新你的Github页面进入刚才新建的那个仓库里面就会发现项目已经成功上传了。
 至此就完成了将本地项目上传到Github的整个过程。
 
-另外，这里有个坑需要注意一下，就是在上面5创建远程仓库的时候，如果你勾选了Initialize this repository with a README（就是创建仓库的时候自动给你创建一个README文件），那么到了6将本地仓库内容推送到远程仓库的时候就会报一个failed to push some refs to https://github.com/guyibang/TEST2.git的错。
+另外，这里有个坑需要注意一下，就是在上面5创建远程仓库的时候，如果你勾选了Initialize this repository with a README（就是创建仓库的时候自动给你创建一个README文件），那么到了6将本地仓库内容推送到远程仓库的时候就会报一个failed to push some refs to https://github.com/hairui1986sd/hello-vue.git的错。
 这是由于你新创建的那个仓库里面的README文件不在本地仓库目录中，这时我们可以通过以下命令先将内容合并以下：
 
 $ git pull --rebase origin master
@@ -58,7 +58,7 @@ $ git pull --rebase origin master
 
 3、再通过git commit -m "注释内容"把项目提交到仓库；
 
-4、在Github上设置好SSH密钥后，新建一个远程仓库，通过git remote add origin https://github.com/guyibang/TEST2.git将本地仓库和远程仓库进行关联；
+4、在Github上设置好SSH密钥后，新建一个远程仓库，通过git remote add origin https://github.com/hairui1986sd/hello-vue.git将本地仓库和远程仓库进行关联；
 
 5、最后通过git push -u origin master把本地仓库的项目推送到远程仓库（也就是Github）上；（若新建远程仓库的时候自动创建了README文件会报错，解决办法看上面）。
 
